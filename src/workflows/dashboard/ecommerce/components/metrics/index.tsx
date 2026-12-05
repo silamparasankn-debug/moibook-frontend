@@ -4,8 +4,8 @@ import MetricCard from "./metric-card";
 type EcommerceMetricsProps = {
   totalAmount?: number;
   totalMembers?: number;
-  loading?: boolean;
-};
+  loading?: boolean; 
+}; 
 
 function formatAmount(value: number) {
   return `₹${Number(value || 0).toLocaleString("en-IN", {
